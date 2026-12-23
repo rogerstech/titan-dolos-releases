@@ -30,7 +30,7 @@ Titan Dolos turns on the game's own developer settings when it starts. Nothing i
 | Unlock all magic slots | Only while it's ticked. |
 | Give 1 of every item | ⚠️ Also adds unused "no data" items that **can't be dropped**. Back up your save first. |
 
-**Marked "untested" in the app:** adding rings, Photo mode, the developers' debug menu.
+**Marked "untested" in the app:** adding rings, Photo mode.
 
 **Not available:** infinite MP and infinite arrows. The game ignores those settings.
 
