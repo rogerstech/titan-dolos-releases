@@ -1,2 +1,115 @@
-# titan-dolos-releases
-Titan Dolos installers (update channel). Offline-only cheat launcher for single-player games.
+# Titan Dolos
+
+An **offline-only** cheat launcher for single-player games on Windows. Pick your cheats and press Play. Titan Dolos starts the game with them turned on and puts everything back when the game closes.
+
+**Download the latest version:** [Releases → Latest](https://github.com/rogerstech/titan-dolos-releases/releases/latest)
+
+> ⚠️ **Offline and single-player only.** Never take a cheated character or save online. Doing that can get your account flagged or banned, and it ruins the game for other people.
+
+---
+
+## Supported games
+
+### Demon's Souls (Regaliant)
+
+Titan Dolos turns on the game's own developer settings when it starts. Nothing is injected into the game's memory.
+
+**Confirmed working:**
+
+| Cheat | Notes |
+|---|---|
+| God mode | You take no damage from hits. **Long falls still kill you.** That's on purpose: keep some fear of death. |
+| Infinite stamina | Stamina refills almost instantly. |
+| One-hit kills | |
+| Carry more items | Raises the item weight limit, so big stacks fit. |
+| Skip the start-up logos | |
+| Cutscene skip without the confirm prompt | You still hold the skip button. |
+| Add souls | Set the amount in the app. |
+| Add items | Search the built-in item list by name, set the amount, press **Add to list**. Works for goods (stones, consumables), weapons, shields and armor. |
+| Learn every spell and miracle | **Permanent:** the spells stay after you untick it. |
+| Unlock all magic slots | Only while it's ticked. |
+| Give 1 of every item | ⚠️ Also adds unused "no data" items that **can't be dropped**. Back up your save first. |
+
+**Marked "untested" in the app:** adding rings, Photo mode, the developers' debug menu.
+
+**Not available:** infinite MP and infinite arrows. The game ignores those settings.
+
+Tips:
+- Items arrive a minute or two after your save loads. You can change the delay in the app.
+- Big stacks can fail all at once if you're over the weight limit. Turn on **Carry more items**.
+- Regaliant backs up your save before each session's first change:
+  `%APPDATA%\Regaliant\save-backups\`
+
+### Elden Ring (Steam)
+
+- **Play with cheats (offline)** starts the game without Easy Anti-Cheat, blocks its internet for the session (one admin prompt), and backs up your save first.
+- Cheats: Infinite HP, Infinite FP, Infinite stamina, +100,000 runes, One-hit kills, Infinite items. Each has a hotkey (Ctrl+F1 to Ctrl+F6).
+- **Separate cheat save (recommended):** turn **off** Steam Cloud for Elden Ring first. Your normal save is moved aside during the session and put back afterwards.
+- **Play online (no cheats)** starts the game normally with Easy Anti-Cheat.
+
+---
+
+## Install
+
+1. Download **TitanDolos-Setup-x.y.z.exe** (installer) or **TitanDolos-x.y.z-portable.zip** (no install) from [the latest release](https://github.com/rogerstech/titan-dolos-releases/releases/latest).
+2. **Windows SmartScreen** will say "Windows protected your PC" because the app isn't code-signed. Click **More info → Run anyway**.
+3. The installer needs no admin rights. It installs to:
+   ```
+   %LOCALAPPDATA%\Programs\Titan Dolos
+   ```
+4. Updates: press **Update now** in the app. It downloads from this page and checks the file's SHA-256 before installing.
+
+Needs Windows 10 or 11 (.NET Framework 4.8, already built in).
+
+---
+
+## Windows Defender
+
+Cheat tools change how games run, so antivirus software often flags them as "HackTool" or "Trainer" even when they're harmless. If Defender quarantines or deletes Titan Dolos, you can add an exclusion for **its folder only**.
+
+### ⚠️ Read this before adding an exclusion
+
+- **Defender stops scanning everything inside an excluded folder.** Anything that lands there later, including malware, won't be checked.
+- **Exclude only the Titan Dolos folder.** Never exclude a whole drive, `Downloads`, `Desktop`, `C:\Users\<you>` or `%LOCALAPPDATA%` as a whole.
+- **Download only from this page.** A copy from anywhere else (Discord re-uploads, mirrors, "cracked" versions) could be anything. Don't exclude it.
+- **Check the file hash first.** Every release has a `SHA256SUMS.txt`. In PowerShell:
+  ```
+  Get-FileHash .\TitanDolos-Setup-*.exe -Algorithm SHA256
+  ```
+  The result must match the line in `SHA256SUMS.txt` exactly. If it doesn't match, delete the file and don't run it.
+- **Remove the exclusion when you uninstall** Titan Dolos.
+
+### How to add the exclusion
+
+1. Open **Windows Security** → **Virus & threat protection**.
+2. Under *Virus & threat protection settings*, click **Manage settings**.
+3. Scroll to **Exclusions** → **Add or remove exclusions** → **Add an exclusion** → **Folder**.
+4. Pick the install folder (paste this into the address bar):
+   ```
+   %LOCALAPPDATA%\Programs\Titan Dolos
+   ```
+   If you use the portable zip, pick the folder you unzipped it into instead.
+
+If Defender already quarantined it: **Windows Security → Virus & threat protection → Protection history**, open the entry and choose **Restore**. Only do that if you downloaded the file from this page and the hash matched.
+
+To remove the exclusion later, go back to **Add or remove exclusions** and remove the folder.
+
+---
+
+## If something goes wrong
+
+- Elden Ring: your save folder is zipped to `Documents\Titan Dolos\Save Backups` before every cheat session.
+- Demon's Souls: Regaliant keeps its own save backups (see the tips above).
+- The app's log is at:
+  ```
+  %APPDATA%\TitanDolos\dolos.log
+  ```
+- For Demon's Souls, the game's own log is the `dsport.log` in the newest folder under `%LOCALAPPDATA%\Regaliant\logs\`.
+
+---
+
+## Credits
+
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`.
+
+Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint or the Regaliant project.
