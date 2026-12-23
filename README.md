@@ -25,12 +25,12 @@ Titan Dolos turns on the game's own developer settings when it starts. Nothing i
 | Skip the start-up logos | |
 | Cutscene skip without the confirm prompt | You still hold the skip button. |
 | Add souls | Set the amount in the app. |
-| Add items | Search the built-in item list by name, set the amount, press **Add to list**. Works for goods (stones, consumables), weapons, shields and armor. |
+| Add items | Search the built-in item list by name, set the amount, press **Add to list**. Works for goods (stones, consumables), weapons, shields, armor and rings. |
 | Learn every spell and miracle | **Permanent:** the spells stay after you untick it. |
 | Unlock all magic slots | Only while it's ticked. |
 | Give 1 of every item | ⚠️ Also adds unused "no data" items that **can't be dropped**. Back up your save first. |
 
-**Marked "untested" in the app:** adding rings.
+**Untested:** adding a single spell by ID (`s ID`). Use **Learn every spell and miracle** instead.
 
 **Not available:** infinite MP and infinite arrows. The game ignores those settings.
 
