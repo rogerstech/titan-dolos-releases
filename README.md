@@ -29,6 +29,8 @@ Titan Dolos turns on the game's own developer settings when it starts. Nothing i
 | Learn every spell and miracle | **Permanent:** the spells stay after you untick it. |
 | Unlock all magic slots | Only while it's ticked. |
 | Give 1 of every item | ⚠️ Also adds unused "no data" items that **can't be dropped**. Back up your save first. |
+| World tendency | Pure White (+200), Neutral (0) or Pure Black (-200) for all worlds at once or per world (Boletarian Palace, Stonefang Tunnel, Tower of Latria, Shrine of Storms, Valley of Defilement). Saved to your game, so set "Don't change" afterwards if you want it to move normally again. |
+| Show tendency numbers | Shows the real tendency values on the World/Character Tendency screen. |
 
 **Untested:** adding a single spell by ID (`s ID`). Use **Learn every spell and miracle** instead.
 
