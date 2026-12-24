@@ -49,7 +49,7 @@ Tips:
 - Online play stays on (bbport's servers are community-run). Tick **Block Bloodborne's internet while cheating** to keep a session offline (one admin prompt).
 - **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Confirmed working.**
 - **Insight:** add or remove (0 to 99). **Confirmed working.**
-- **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. Untested.
+- **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. **Confirmed working.**
 - bbport's own launcher already has never die, stealth, silent footsteps, Rally that never fades and enemy control (its Cheats page).
 
 ### Elden Ring (Steam)
