@@ -45,9 +45,10 @@ Tips:
 ### Bloodborne (bbport, game version 1.09)
 
 - Point the app at `Bloodborne.exe` in your bbport folder once.
-- **Play with cheats (offline)** starts the game with your saved bbport settings and blocks its internet for the session (one admin prompt). bbport can play online, so **cheats never start without the block**. Your `user\` save folder is backed up first.
+- **Play with cheats** starts the game with your saved bbport settings, or connects to it if it's already running. Your `user\` save folder is backed up first.
+- Online play stays on (bbport's servers are community-run). Tick **Block Bloodborne's internet while cheating** to keep a session offline (one admin prompt).
 - **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Confirmed working.**
-- **Insight:** add or remove (0 to 99). Untested.
+- **Insight:** add or remove (0 to 99). **Confirmed working.**
 - **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. Untested.
 - bbport's own launcher already has never die, stealth, silent footsteps, Rally that never fades and enemy control (its Cheats page).
 
