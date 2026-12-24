@@ -49,8 +49,12 @@ Tips:
 - Online play stays on (bbport's servers are community-run). Tick **Block Bloodborne's internet while cheating** to keep a session offline (one admin prompt).
 - **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Confirmed working.**
 - **Insight:** add or remove (0 to 99). **Confirmed working.**
+- **No HP loss (Ctrl+F1):** HP goes back to full as soon as you're hurt. **Confirmed working.**
+- **Infinite stamina (Ctrl+F2)** and **No frenzy (Ctrl+F3):** stamina refilled and the frenzy meter kept empty, 20 times a second. Untested.
+- **One-hit kills (Ctrl+F5):** anything that takes damage dies from it, except you (NPC helpers too, if they get hit). **Offline only:** it works only when the game was started with **Play with cheats** while **Block Bloodborne's internet while cheating** is ticked, so it can't be used on other players. Untested.
 - **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. **Confirmed working.**
-- **Blood gems and Caryll runes:** same list and Give button. Search by name or effect; **Strongest only** shows the top rating of each. Each gem has the one effect listed. Untested.
+- **Blood gems and Caryll runes:** same list and Give button. Search by name or effect; **Strongest only** shows the top rating of each. Each gem has the one effect listed. **Confirmed working.**
+- **Materials** (Blood Stone Shards to Blood Rock, chalice ritual materials) **Confirmed working**, and **consumables** (Blood Vials, Quicksilver Bullets, Molotovs, papers, Coldblood; quest items left out) untested: both come with an amount (1 to 99).
 - bbport's own launcher already has never die, stealth, silent footsteps, Rally that never fades and enemy control (its Cheats page).
 
 ### Elden Ring (Steam)
@@ -123,6 +127,6 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## Credits
 
-The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0).
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The Bloodborne stamina address comes from the [GoldHEN cheat repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository)'s Bloodborne 1.09 cheats. The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0).
 
 Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, the Regaliant project or bbport.
