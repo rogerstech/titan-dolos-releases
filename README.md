@@ -52,7 +52,7 @@ Tips:
 - **No HP loss (Ctrl+F1):** HP goes back to full as soon as you're hurt. **Confirmed working.**
 - **Infinite stamina (Ctrl+F2):** stamina refilled 20 times a second. **Confirmed working.**
 - **No frenzy (Ctrl+F3):** the frenzy meter kept empty, 20 times a second. Untested.
-- **Infinite consumables (Ctrl+F6):** while it's on, using an item doesn't use it up. Putting items in storage or giving them away copies them instead. Untested.
+- **Infinite consumables (Ctrl+F6):** while it's on, using an item doesn't use it up. Putting items in storage or giving them away copies them instead. **Confirmed working.**
 - **One-hit kills (Ctrl+F5):** anything that takes damage dies from it, except you (NPC helpers too, if they get hit). **Offline only:** it works only when the game was started with **Play with cheats** while **Block Bloodborne's internet while cheating** is ticked, so it can't be used on other players. Untested.
 - **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. **Confirmed working.**
 - **Blood gems and Caryll runes:** same list and Give button. Search by name or effect; **Strongest only** shows the top rating of each. Each gem has the one effect listed. **Confirmed working.**
