@@ -42,6 +42,13 @@ Tips:
 - Regaliant backs up your save before each session's first change:
   `%APPDATA%\Regaliant\save-backups\`
 
+### Bloodborne (bbport, game version 1.09)
+
+- Point the app at `Bloodborne.exe` in your bbport folder once.
+- **Play with cheats (offline)** starts the game with your saved bbport settings and blocks its internet for the session (one admin prompt). bbport can play online, so **cheats never start without the block**. Your `user\` save folder is backed up first.
+- Cheats: **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Untested in game.**
+- bbport's own launcher already has never die, stealth, silent footsteps, Rally that never fades and enemy control (its Cheats page).
+
 ### Elden Ring (Steam)
 
 - **Play with cheats (offline)** starts the game without Easy Anti-Cheat, blocks its internet for the session (one admin prompt), and backs up your save first.
@@ -100,7 +107,7 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## If something goes wrong
 
-- Elden Ring: your save folder is zipped to `Documents\Titan Dolos\Save Backups` before every cheat session.
+- Elden Ring and Bloodborne: your save folder is zipped to `Documents\Titan Dolos\Save Backups` before every cheat session.
 - Demon's Souls: Regaliant keeps its own save backups (see the tips above).
 - The app's log is at:
   ```
@@ -112,6 +119,6 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## Credits
 
-The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`.
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0).
 
-Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint or the Regaliant project.
+Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, the Regaliant project or bbport.
