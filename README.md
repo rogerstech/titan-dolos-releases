@@ -46,7 +46,9 @@ Tips:
 
 - Point the app at `Bloodborne.exe` in your bbport folder once.
 - **Play with cheats (offline)** starts the game with your saved bbport settings and blocks its internet for the session (one admin prompt). bbport can play online, so **cheats never start without the block**. Your `user\` save folder is backed up first.
-- Cheats: **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Untested in game.**
+- **Add Blood Echoes** (any amount, max 999,999,999) and **Ctrl+F4** for +100,000. **Confirmed working.**
+- **Insight:** add or remove (0 to 99). Untested.
+- **Weapons and armor:** search the built-in list, pick the upgrade (+0 to +10; Uncanny and Lost versions are listed separately) and press **Give**. The item arrives through the game's own pickup code. Untested.
 - bbport's own launcher already has never die, stealth, silent footsteps, Rally that never fades and enemy control (its Cheats page).
 
 ### Elden Ring (Steam)
@@ -119,6 +121,6 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## Credits
 
-The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0).
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0).
 
 Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, the Regaliant project or bbport.
