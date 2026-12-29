@@ -66,6 +66,14 @@ Tips:
 - **Separate cheat save (recommended):** turn **off** Steam Cloud for Elden Ring first. Your normal save is moved aside during the session and put back afterwards.
 - **Play online (no cheats)** starts the game normally with Easy Anti-Cheat.
 
+### Armored Core VI (Steam)
+
+- **Play with cheats (offline)** starts the game without Easy Anti-Cheat, so it runs in its own offline mode (no PvP, no online parts). It blocks the game's internet for the session (one admin prompt) and backs up your save first.
+- Cheats: God mode (Ctrl+F1), Infinite EN (Ctrl+F2), Infinite ammo (Ctrl+F3), +1,000,000 COAM (Ctrl+F4, or any amount), One-hit kills (Ctrl+F5), No overheat (Ctrl+F6). **All untested in game so far.**
+- One-hit kills and No overheat change a few bytes of the game's code while ticked. The game sometimes undoes them and Dolos puts them back. No overheat affects every weapon in the fight. One-hit kills can also finish an allied AC that an enemy hits.
+- **Separate cheat save (recommended):** turn **off** Steam Cloud for Armored Core VI first. Your normal save is moved aside during the session and put back afterwards.
+- **Play online (no cheats)** starts the game normally with Easy Anti-Cheat.
+
 ---
 
 ## Install
@@ -117,7 +125,7 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## If something goes wrong
 
-- Elden Ring and Bloodborne: your save folder is zipped to `Documents\Titan Dolos\Save Backups` before every cheat session.
+- Elden Ring, Armored Core VI and Bloodborne: your save folder is zipped to `Documents\Titan Dolos\Save Backups` before every cheat session.
 - Demon's Souls: Regaliant keeps its own save backups (see the tips above).
 - The app's log is at:
   ```
@@ -129,6 +137,6 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## Credits
 
-The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The Bloodborne stamina address comes from the [GoldHEN cheat repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository)'s Bloodborne 1.09 cheats. The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0).
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The Bloodborne stamina address comes from the [GoldHEN cheat repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository)'s Bloodborne 1.09 cheats. The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0). The Armored Core VI memory offsets come from [The Grand Archives' ARMORED CORE VI Cheat Engine table](https://github.com/The-Grand-Archives/ARMORED-CORE-VI-CT-TGA) (GPL-3.0).
 
 Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, the Regaliant project or bbport.
