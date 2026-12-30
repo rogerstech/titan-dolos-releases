@@ -74,14 +74,6 @@ Tips:
 - **Separate cheat save (recommended):** turn **off** Steam Cloud for Armored Core VI first. Your normal save is moved aside during the session and put back afterwards.
 - **Play online (no cheats)** starts the game normally with Easy Anti-Cheat.
 
-### Mortal Shell II (Steam)
-
-- The cheats run inside the game through a small mod for [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (an open-source Unreal mod loader, MIT licence, shipped with Titan Dolos). **Install cheat mod** puts it in the game folder and **Remove cheat mod** takes it out again. **Play with cheats** installs or updates it for you.
-- **Play with cheats (offline)** starts the game through Steam and blocks its internet for the whole session (one admin prompt; decline it and cheats don't start). The mod also switches every cheat off if a co-op session is ever active, and within 10 seconds of Titan Dolos closing. Your save folder is backed up first.
-- Cheats: God mode (Ctrl+F1), Infinite Resolve (Ctrl+F2), Infinite sidearm ammo (Ctrl+F3), Add Coin (Ctrl+F4, any amount; Gloom has its own button), One-hit kills (Ctrl+F5, enemies only), Infinite healing charges (Ctrl+F6). The game has no stamina bar, so there's no stamina cheat. **All untested in game so far.**
-- **Give items:** a searchable list of 236 items taken from the game's own files: currency, Tarforge materials, weapons, sidearms, shells, seals, tarstones, Nektar and key items. Items arrive through the game's own add-item code and are saved like a pickup. Key items can skip a puzzle or confuse a quest, so only give them if you mean to.
-- **Play normally (cheats off)** starts the game through Steam. The mod does nothing unless a Titan Dolos cheat session is running.
-
 ---
 
 ## Install
@@ -145,6 +137,6 @@ To remove the exclusion later, go back to **Add or remove exclusions** and remov
 
 ## Credits
 
-The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The Bloodborne stamina address comes from the [GoldHEN cheat repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository)'s Bloodborne 1.09 cheats. The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0). The Armored Core VI memory offsets come from [The Grand Archives' ARMORED CORE VI Cheat Engine table](https://github.com/The-Grand-Archives/ARMORED-CORE-VI-CT-TGA) (GPL-3.0). The Mortal Shell II cheats run on [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) v4.0.0 and its Mortal Shell II config (MIT licence, © UE4SS-RE); its licence ships with the app as `data\ue4ss\LICENSE-UE4SS.txt`.
+The Demon's Souls item list comes from [sekhnat/des-save-editor](https://github.com/sekhnat/des-save-editor) (MIT licence, © 2026 sekhnat). The licence text ships with the app as `THIRD-PARTY-des-items-LICENSE.txt`. The Bloodborne 1.09 memory addresses come from [ASNH0/Bloodborne-shadps4-mod-menu](https://github.com/ASNH0/Bloodborne-shadps4-mod-menu) (MIT licence, © 2026 ASNH0). The Bloodborne stamina address comes from the [GoldHEN cheat repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository)'s Bloodborne 1.09 cheats. The game's add-item address comes from [billymooreq/bloodborne-practice-tool](https://github.com/billymooreq/bloodborne-practice-tool) (MIT licence, © 2026 billymoore). Bloodborne weapon and armor names and IDs come from [Noxde/Bloodborne-save-editor](https://github.com/Noxde/Bloodborne-save-editor) (GPL-3.0). The Armored Core VI memory offsets come from [The Grand Archives' ARMORED CORE VI Cheat Engine table](https://github.com/The-Grand-Archives/ARMORED-CORE-VI-CT-TGA) (GPL-3.0).
 
-Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, Cold Symmetry, Playstack, the Regaliant project or bbport.
+Titan Dolos isn't affiliated with FromSoftware, Bandai Namco, Sony, Bluepoint, the Regaliant project or bbport.
